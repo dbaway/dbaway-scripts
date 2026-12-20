@@ -1,0 +1,7 @@
+name recovery_model_desc log_reuse_wait_desc
+---- ------------------- -------------------
+Sales FULL ACTIVE_TRANSACTION
+Changed database context to 'Sales'.
+total_mb used_pct
+-------- --------
+64.0 99.8

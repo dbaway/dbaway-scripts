@@ -1,0 +1,5 @@
+Msg 9002, Level 17, State 2, Server a57a67079dcb, Line 7
+The transaction log for database 'Sales' is full due to 'LOG_BACKUP' and the holdup lsn is (42:336:1).
+-- diag antes: Sales FULL LOG_BACKUP | total_mb 64.0 used_pct 99.8
+-- BACKUP LOG successfully processed 8114 pages in 0.135 seconds (469.560 MB/sec).
+-- diag despues: Sales FULL NOTHING | total_mb 64.0 used_pct 6.9

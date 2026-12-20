@@ -1,0 +1,5 @@
+Changed database context to 'Sales'.
+name size_mb
+---- -------
+Sales_log 64.0
+Sales_log2 64.0

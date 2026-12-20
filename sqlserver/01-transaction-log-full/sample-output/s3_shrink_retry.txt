@@ -1,0 +1,11 @@
+Changed database context to 'Sales'.
+DbId FileId CurrentSize MinimumSize UsedPages EstimatedPages
+---- ------ ----------- ----------- --------- --------------
+5 2 4096 2048 4096 2048
+DBCC execution completed. If DBCC printed error messages, contact your system administrator.
+size_mb
+-------
+32.0
+vlf_count active_vlfs
+--------- -----------
+8 1

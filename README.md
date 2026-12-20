@@ -1,0 +1,11 @@
+# DBA Way scripts
+
+Scripts and labs from the [DBA Way](https://www.youtube.com/@DBAWay) YouTube channel: one real database problem per video (SQL Server, PostgreSQL, Oracle).
+
+| Video | Folder |
+|-------|--------|
+| #01 SQL Server Transaction Log Full (Error 9002) | [sqlserver/01-transaction-log-full](sqlserver/01-transaction-log-full) |
+
+Lab scripts create load and break things on purpose. Read each script header before running it, and never run lab scripts in production.
+
+Licensed under the MIT License.

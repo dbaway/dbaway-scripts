@@ -1,0 +1,13 @@
+Transaction information for database 'Sales'.
+
+Oldest active transaction:
+    SPID (server process ID): 51
+    UID (user ID) : -1
+    Name          : user_transaction
+    LSN           : (57:7720:1)
+    Start time    : Dec 20 2026  5:41:28:910PM
+    SID           : 0x01
+DBCC execution completed. If DBCC printed error messages, contact your system administrator.
+session_id login_name host_name program_name database_transaction_begin_time log_mb
+---------- ---------- --------- ------------ ------------------------------- ------
+51 sa a57a67079dcb SQLCMD 2026-12-20 17:41:28.910 .00

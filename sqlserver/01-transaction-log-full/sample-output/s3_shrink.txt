@@ -1,0 +1,17 @@
+Changed database context to 'Sales'.
+DbId FileId CurrentSize MinimumSize UsedPages EstimatedPages
+---- ------ ----------- ----------- --------- --------------
+5 3 8192 8192 8192 8192
+DBCC execution completed. If DBCC printed error messages, contact your system administrator.
+The file 'Sales_log2' has been removed.
+vlf_count active_vlfs
+--------- -----------
+16 1
+Cannot shrink log file 2 (Sales_log) because the logical log file located at the end of the file is in use.
+DbId FileId CurrentSize MinimumSize UsedPages EstimatedPages
+---- ------ ----------- ----------- --------- --------------
+5 2 7680 2048 7680 2048
+DBCC execution completed. If DBCC printed error messages, contact your system administrator.
+vlf_count active_vlfs
+--------- -----------
+15 2
