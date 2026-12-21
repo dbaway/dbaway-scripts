@@ -1,0 +1,8 @@
+spid role isolation_level wait_mode wait_resource input_buffer
+---- ---- --------------- --------- ------------- ------------
+69 VICTIM repeatable read (3) X KEY: 5:72057594045857792 (c1ceb6ec8491) /* Cause 3 - lock conversion (read, check, update) under REPEATABLE READ.    Run this same script in two sessions within 5 seconds. LAB ONLY. All supported versions. */ USE Sales; SET NOCOUNT ON; SET
+68 survivor repeatable read (3) X KEY: 5:72057594045857792 (c1ceb6ec8491) /* Cause 3 - lock conversion (read, check, update) under REPEATABLE READ.    Run this same script in two sessions within 5 seconds. LAB ONLY. All supported versions. */ USE Sales; SET NOCOUNT ON; SET
+resource_type object_name index_name owner_process owner_mode waiter_process waiter_mode request_type
+------------- ----------- ---------- ------------- ---------- -------------- ----------- ------------
+keylock Sales.dbo.Products PK_Products process1008983088 S process100005f848 X convert
+keylock Sales.dbo.Products PK_Products process100005f848 S process1008983088 X convert

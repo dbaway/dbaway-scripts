@@ -1,0 +1,10 @@
+utc_time victim deadlock_graph
+-------- ------ --------------
+2026-12-21 00:03:44.7830000 process100005f848 <deadlock><victim-list><victimProc
+2026-12-21 00:00:53.3440000 process100c3eb468 <deadlock><victim-list><victimProc
+2026-12-21 00:00:53.2390000 process100c3eb468 <deadlock><victim-list><victimProc
+deadlocks_in_system_health
+--------------------------
+182
+
+(1 rows affected)

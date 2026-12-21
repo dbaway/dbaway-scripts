@@ -1,0 +1,2 @@
+Changed database context to 'Sales'.
+committed, stock read = 1000
