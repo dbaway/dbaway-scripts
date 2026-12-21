@@ -1,0 +1,8 @@
+spid role isolation_level wait_mode wait_resource input_buffer
+---- ---- --------------- --------- ------------- ------------
+67 VICTIM read committed (2) X KEY: 5:72057594045792256 (8194443284a0) /* Cause 1 - inverted access order. Session 2: Customers, then Orders. LAB ONLY. All supported versions. */ USE Sales; SET NOCOUNT ON; BEGIN TRAN;     UPDATE dbo.Customers SET Balance = Balance + 100
+51 survivor read committed (2) X KEY: 5:72057594045726720 (f34b3d59c365) /* Cause 1 - inverted access order. Session 1: Orders, then Customers.    Run together with 03_cause1_session2.sql (within 5 seconds). LAB ONLY. All supported versions. */ USE Sales; SET NOCOUNT ON; 
+resource_type object_name index_name owner_process owner_mode waiter_process waiter_mode request_type
+------------- ----------- ---------- ------------- ---------- -------------- ----------- ------------
+keylock Sales.dbo.Orders PK_Orders process10089828c8 X process10089b1848 X wait
+keylock Sales.dbo.Customers PK_Customers process10089b1848 X process10089828c8 X wait

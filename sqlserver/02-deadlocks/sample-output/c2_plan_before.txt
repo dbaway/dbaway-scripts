@@ -1,0 +1,3 @@
+  |--Nested Loops(Inner Join, OUTER REFERENCES:([Sales].[dbo].[Orders].[OrderID]))
+       |--Index Seek(OBJECT:([Sales].[dbo].[Orders].[IX_Orders_CustomerID]), SEEK:([Sales].[dbo].[Orders].[CustomerID]=(7920)) ORDERED FORWARD)
+       |--Clustered Index Seek(OBJECT:([Sales].[dbo].[Orders].[PK_Orders]), SEEK:([Sales].[dbo].[Orders].[OrderID]=[Sales].[dbo].[Orders].[OrderID]) LOOKUP ORDERED FORWARD)

@@ -1,0 +1,8 @@
+spid role isolation_level wait_mode wait_resource input_buffer
+---- ---- --------------- --------- ------------- ------------
+67 VICTIM read committed (2) S KEY: 5:72057594045792256 (8194443284a0) /* Cause 2 - key lookup deadlock. Reader: seek on IX_Orders_CustomerID + key lookup into PK_Orders.    Loops for ~30 s. Run together with 05_cause2_writer.sql. LAB ONLY. All supported versions. */ US
+51 survivor read committed (2) X KEY: 5:72057594045923328 (a90e04d99db1) /* Cause 2 - key lookup deadlock. Writer: updates the clustered row first, then the nonclustered key (CustomerID).    Loops for ~30 s. LAB ONLY. All supported versions. */ USE Sales; SET NOCOUNT ON; 
+resource_type object_name index_name owner_process owner_mode waiter_process waiter_mode request_type
+------------- ----------- ---------- ------------- ---------- -------------- ----------- ------------
+keylock Sales.dbo.Orders PK_Orders process1015c9c8c8 X process100c3eb468 S wait
+keylock Sales.dbo.Orders IX_Orders_CustomerID process100c3eb468 S process1015c9c8c8 X wait

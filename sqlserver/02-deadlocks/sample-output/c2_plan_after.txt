@@ -1,0 +1,1 @@
+  |--Index Seek(OBJECT:([Sales].[dbo].[Orders].[IX_Orders_CustomerID]), SEEK:([Sales].[dbo].[Orders].[CustomerID]=CONVERT_IMPLICIT(int,[@1],0)) ORDERED FORWARD)

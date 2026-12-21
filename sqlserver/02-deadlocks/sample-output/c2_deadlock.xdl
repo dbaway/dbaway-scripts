@@ -1,0 +1,115 @@
+<?xml version="1.0" ?>
+<deadlock>
+  <victim-list>
+    <victimProcess id="process100c3eb468"/>
+  </victim-list>
+  <process-list>
+    <process id="process100c3eb468" taskpriority="0" logused="0" waitresource="KEY: 5:72057594045792256 (8194443284a0)" waittime="101" ownerId="20918" transactionname="SELECT" lasttranstarted="2026-12-21T00:00:53.240" XDES="0x1003696188" lockMode="S" schedulerid="2" kpid="820" status="suspended" spid="67" sbid="0" ecid="0" priority="0" trancount="0" lastbatchstarted="2026-12-21T00:00:23.290" lastbatchcompleted="2026-12-21T00:00:23.287" lastattention="1900-01-01T00:00:00.287" clientapp="SQLCMD" hostname="be90d38019b2" hostpid="379" loginname="sa" isolationlevel="read committed (2)" xactid="20918" currentdb="5" currentdbname="Sales" lockTimeout="4294967295" clientoption1="538968096" clientoption2="128056">
+      <stackFrames>
+        <frame id="00" address="0x3FFF9979EAFF" pdb="sqlpal.pdb" age="1" guid="3D55DC80-3655-0FED-73A6-BFE28547C354" module="sqlpal" rva="0x39EAFF"/>
+        <frame id="01" address="0x3FFF9965364F" pdb="sqlpal.pdb" age="1" guid="3D55DC80-3655-0FED-73A6-BFE28547C354" module="sqlpal" rva="0x25364F"/>
+        <frame id="02" address="0x3FFF996530DF" pdb="sqlpal.pdb" age="1" guid="3D55DC80-3655-0FED-73A6-BFE28547C354" module="sqlpal" rva="0x2530DF"/>
+        <frame id="03" address="0x3FFF99601F6E" pdb="sqlpal.pdb" age="1" guid="3D55DC80-3655-0FED-73A6-BFE28547C354" module="sqlpal" rva="0x201F6E"/>
+        <frame id="04" address="0x3FFF9979E75B" pdb="sqlpal.pdb" age="1" guid="3D55DC80-3655-0FED-73A6-BFE28547C354" module="sqlpal" rva="0x39E75B"/>
+        <frame id="05" address="0xA001361CF" pdb="ntdll.pdb" age="1" guid="EEBB2268-95A5-C54B-E5E7-7E2BE400EEBE" module="ntdll" rva="0xF61CF"/>
+        <frame id="06" address="0xA01A9D963" pdb="kernelbase.pdb" age="1" guid="CE9E3D82-F880-FEFB-1CDB-53DC3618DD86" module="kernelbase" rva="0x3D963"/>
+        <frame id="07" address="0xA08EB23AE" pdb="SqlDK.pdb" age="2" guid="8EF4B9D8-4C6D-42D2-8A64-35ED3E0BBA5E" module="SqlDK" rva="0x23AE"/>
+        <frame id="08" address="0xA08EB1F77" pdb="SqlDK.pdb" age="2" guid="8EF4B9D8-4C6D-42D2-8A64-35ED3E0BBA5E" module="SqlDK" rva="0x1F77"/>
+        <frame id="09" address="0xA08EB3287" pdb="SqlDK.pdb" age="2" guid="8EF4B9D8-4C6D-42D2-8A64-35ED3E0BBA5E" module="SqlDK" rva="0x3287"/>
+        <frame id="10" address="0xA02273509" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0xB3509"/>
+        <frame id="11" address="0xA02273316" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0xB3316"/>
+        <frame id="12" address="0xA021D0CD4" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x10CD4"/>
+        <frame id="13" address="0xA021DA508" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x1A508"/>
+        <frame id="14" address="0xA021DF778" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x1F778"/>
+        <frame id="15" address="0xA021DAE31" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x1AE31"/>
+        <frame id="16" address="0xA021DB7AF" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x1B7AF"/>
+        <frame id="17" address="0xA021DB893" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x1B893"/>
+        <frame id="18" address="0xA02229A3E" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x69A3E"/>
+        <frame id="19" address="0xA08461997" pdb="SqlTsEs.pdb" age="2" guid="34C7D759-356C-4508-ABA5-87E0AB2BCFEC" module="SqlTsEs" rva="0x1997"/>
+        <frame id="20" address="0xA0222713D" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x6713D"/>
+        <frame id="21" address="0xA022258C9" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x658C9"/>
+        <frame id="22" address="0xA02229895" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x69895"/>
+        <frame id="23" address="0xA022258C9" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x658C9"/>
+        <frame id="24" address="0xA0222D4AF" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x6D4AF"/>
+        <frame id="25" address="0xA05554523" pdb="sqllang.pdb" age="2" guid="12222287-F06B-4A5D-A93F-D2BC9E982956" module="sqllang" rva="0x14523"/>
+        <frame id="26" address="0xA0555471E" pdb="sqllang.pdb" age="2" guid="12222287-F06B-4A5D-A93F-D2BC9E982956" module="sqllang" rva="0x1471E"/>
+        <frame id="27" address="0xA0554E5CF" pdb="sqllang.pdb" age="2" guid="12222287-F06B-4A5D-A93F-D2BC9E982956" module="sqllang" rva="0xE5CF"/>
+        <frame id="28" address="0xA0554EA1C" pdb="sqllang.pdb" age="2" guid="12222287-F06B-4A5D-A93F-D2BC9E982956" module="sqllang" rva="0xEA1C"/>
+        <frame id="29" address="0xA0554E338" pdb="sqllang.pdb" age="2" guid="12222287-F06B-4A5D-A93F-D2BC9E982956" module="sqllang" rva="0xE338"/>
+        <frame id="30" address="0xA0554F3D6" pdb="sqllang.pdb" age="2" guid="12222287-F06B-4A5D-A93F-D2BC9E982956" module="sqllang" rva="0xF3D6"/>
+        <frame id="31" address="0xA055590B3" pdb="sqllang.pdb" age="2" guid="12222287-F06B-4A5D-A93F-D2BC9E982956" module="sqllang" rva="0x190B3"/>
+      </stackFrames>
+      <executionStack>
+        <frame procname="adhoc" line="8" stmtstart="774" stmtend="914" sqlhandle="0x020000002aa1bc159ff24b4a3fb7efd5f6c9315be7cdb1ef0000000000000000000000000000000000000000">unknown    </frame>
+      </executionStack>
+      <inputbuf>/* Cause 2 - key lookup deadlock. Reader: seek on IX_Orders_CustomerID + key lookup into PK_Orders.   Loops for ~30 s. Run together with 05_cause2_writer.sql. LAB ONLY. All supported versions. */USE Sales; SET NOCOUNT ON;DECLARE @end datetime2 = DATEADD(SECOND, 30, SYSDATETIME()), @s varchar(10), @a decimal(12,2), @dl int = 0;WHILE SYSDATETIME() &lt; @endBEGIN    BEGIN TRY        SELECT @s = Status, @a = Amount FROM dbo.Orders WHERE CustomerID = 7920;    END TRY    BEGIN CATCH        IF ERROR_NUMBER() = 1205 BEGIN SET @dl += 1; IF @dl = 1 PRINT ERROR_MESSAGE(); END        ELSE THROW;    END CATCH;END;PRINT CONCAT('reader deadlocks: ', @dl);   </inputbuf>
+    </process>
+    <process id="process1015c9c8c8" taskpriority="0" logused="244" waitresource="KEY: 5:72057594045923328 (a90e04d99db1)" waittime="101" ownerId="20919" transactionname="UPDATE" lasttranstarted="2026-12-21T00:00:53.240" XDES="0x1007d90470" lockMode="X" schedulerid="2" kpid="804" status="suspended" spid="51" sbid="0" ecid="0" priority="0" trancount="2" lastbatchstarted="2026-12-21T00:00:23.283" lastbatchcompleted="2026-12-21T00:00:23.283" lastattention="1900-01-01T00:00:00.283" clientapp="SQLCMD" hostname="be90d38019b2" hostpid="378" loginname="sa" isolationlevel="read committed (2)" xactid="20919" currentdb="5" currentdbname="Sales" lockTimeout="4294967295" clientoption1="538968096" clientoption2="128056">
+      <stackFrames>
+        <frame id="00" address="0x3FFF9979EAFF" pdb="sqlpal.pdb" age="1" guid="3D55DC80-3655-0FED-73A6-BFE28547C354" module="sqlpal" rva="0x39EAFF"/>
+        <frame id="01" address="0x3FFF9965364F" pdb="sqlpal.pdb" age="1" guid="3D55DC80-3655-0FED-73A6-BFE28547C354" module="sqlpal" rva="0x25364F"/>
+        <frame id="02" address="0x3FFF996530DF" pdb="sqlpal.pdb" age="1" guid="3D55DC80-3655-0FED-73A6-BFE28547C354" module="sqlpal" rva="0x2530DF"/>
+        <frame id="03" address="0x3FFF996532BF" pdb="sqlpal.pdb" age="1" guid="3D55DC80-3655-0FED-73A6-BFE28547C354" module="sqlpal" rva="0x2532BF"/>
+        <frame id="04" address="0x3FFF99601F6E" pdb="sqlpal.pdb" age="1" guid="3D55DC80-3655-0FED-73A6-BFE28547C354" module="sqlpal" rva="0x201F6E"/>
+        <frame id="05" address="0x3FFF9979E75B" pdb="sqlpal.pdb" age="1" guid="3D55DC80-3655-0FED-73A6-BFE28547C354" module="sqlpal" rva="0x39E75B"/>
+        <frame id="06" address="0xA0013971F" pdb="ntdll.pdb" age="1" guid="EEBB2268-95A5-C54B-E5E7-7E2BE400EEBE" module="ntdll" rva="0xF971F"/>
+        <frame id="07" address="0xA01B5B26F" pdb="kernelbase.pdb" age="1" guid="CE9E3D82-F880-FEFB-1CDB-53DC3618DD86" module="kernelbase" rva="0xFB26F"/>
+        <frame id="08" address="0xA08EC34B7" pdb="SqlDK.pdb" age="2" guid="8EF4B9D8-4C6D-42D2-8A64-35ED3E0BBA5E" module="SqlDK" rva="0x134B7"/>
+        <frame id="09" address="0xA08EC33DA" pdb="SqlDK.pdb" age="2" guid="8EF4B9D8-4C6D-42D2-8A64-35ED3E0BBA5E" module="SqlDK" rva="0x133DA"/>
+        <frame id="10" address="0xA08EB1F77" pdb="SqlDK.pdb" age="2" guid="8EF4B9D8-4C6D-42D2-8A64-35ED3E0BBA5E" module="SqlDK" rva="0x1F77"/>
+        <frame id="11" address="0xA08EB3287" pdb="SqlDK.pdb" age="2" guid="8EF4B9D8-4C6D-42D2-8A64-35ED3E0BBA5E" module="SqlDK" rva="0x3287"/>
+        <frame id="12" address="0xA02273509" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0xB3509"/>
+        <frame id="13" address="0xA02273316" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0xB3316"/>
+        <frame id="14" address="0xA021D0CD4" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x10CD4"/>
+        <frame id="15" address="0xA021DA508" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x1A508"/>
+        <frame id="16" address="0xA021DF778" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x1F778"/>
+        <frame id="17" address="0xA02251358" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x91358"/>
+        <frame id="18" address="0xA0225186A" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x9186A"/>
+        <frame id="19" address="0xA022515EE" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x915EE"/>
+        <frame id="20" address="0xA02251246" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x91246"/>
+        <frame id="21" address="0xA08461997" pdb="SqlTsEs.pdb" age="2" guid="34C7D759-356C-4508-ABA5-87E0AB2BCFEC" module="SqlTsEs" rva="0x1997"/>
+        <frame id="22" address="0xA0221EFCB" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x5EFCB"/>
+        <frame id="23" address="0xA022258C9" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x658C9"/>
+        <frame id="24" address="0xA0222D4AF" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x6D4AF"/>
+        <frame id="25" address="0xA05554523" pdb="sqllang.pdb" age="2" guid="12222287-F06B-4A5D-A93F-D2BC9E982956" module="sqllang" rva="0x14523"/>
+        <frame id="26" address="0xA0556EEB8" pdb="sqllang.pdb" age="2" guid="12222287-F06B-4A5D-A93F-D2BC9E982956" module="sqllang" rva="0x2EEB8"/>
+        <frame id="27" address="0xA0556EC1A" pdb="sqllang.pdb" age="2" guid="12222287-F06B-4A5D-A93F-D2BC9E982956" module="sqllang" rva="0x2EC1A"/>
+        <frame id="28" address="0xA0554E5CF" pdb="sqllang.pdb" age="2" guid="12222287-F06B-4A5D-A93F-D2BC9E982956" module="sqllang" rva="0xE5CF"/>
+        <frame id="29" address="0xA058570D1" pdb="sqllang.pdb" age="2" guid="12222287-F06B-4A5D-A93F-D2BC9E982956" module="sqllang" rva="0x3170D1"/>
+        <frame id="30" address="0xA05856AD7" pdb="sqllang.pdb" age="2" guid="12222287-F06B-4A5D-A93F-D2BC9E982956" module="sqllang" rva="0x316AD7"/>
+        <frame id="31" address="0xA0554F3D6" pdb="sqllang.pdb" age="2" guid="12222287-F06B-4A5D-A93F-D2BC9E982956" module="sqllang" rva="0xF3D6"/>
+        <frame id="32" address="0xA058584C5" pdb="sqllang.pdb" age="2" guid="12222287-F06B-4A5D-A93F-D2BC9E982956" module="sqllang" rva="0x3184C5"/>
+        <frame id="33" address="0xA0554E5CF" pdb="sqllang.pdb" age="2" guid="12222287-F06B-4A5D-A93F-D2BC9E982956" module="sqllang" rva="0xE5CF"/>
+        <frame id="34" address="0xA0554EA1C" pdb="sqllang.pdb" age="2" guid="12222287-F06B-4A5D-A93F-D2BC9E982956" module="sqllang" rva="0xEA1C"/>
+        <frame id="35" address="0xA02391DE0" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x1D1DE0"/>
+        <frame id="36" address="0xA02391942" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x1D1942"/>
+        <frame id="37" address="0xA0238FDF4" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x1CFDF4"/>
+        <frame id="38" address="0xA02390EC2" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x1D0EC2"/>
+        <frame id="39" address="0xA02390827" pdb="sqlmin.pdb" age="2" guid="B3E853C4-D1F7-4963-8FEC-5E4ED55BF01C" module="sqlmin" rva="0x1D0827"/>
+      </stackFrames>
+      <executionStack>
+        <frame procname="adhoc" line="9" stmtstart="52" stmtend="248" sqlhandle="0x020000002728b92cb784367e40d49d60ffde6933e0a6dd980000000000000000000000000000000000000000">unknown    </frame>
+        <frame procname="adhoc" line="9" stmtstart="814" stmtend="996" sqlhandle="0x02000000a2764a3923906c278b633e0f0cbce877e3dab2c20000000000000000000000000000000000000000">unknown    </frame>
+      </executionStack>
+      <inputbuf>/* Cause 2 - key lookup deadlock. Writer: updates the clustered row first, then the nonclustered key (CustomerID).   Loops for ~30 s. LAB ONLY. All supported versions. */USE Sales; SET NOCOUNT ON;DECLARE @end datetime2 = DATEADD(SECOND, 30, SYSDATETIME()), @dl int = 0;WHILE SYSDATETIME() &lt; @endBEGIN    BEGIN TRY        -- moves order 1 between customer 7920 and 7921 and changes its Amount        UPDATE dbo.Orders SET CustomerID = 15841 - CustomerID, Amount = Amount + 1 WHERE OrderID = 1;    END TRY    BEGIN CATCH        IF ERROR_NUMBER() = 1205 SET @dl += 1; ELSE THROW;    END CATCH;END;PRINT CONCAT('writer deadlocks: ', @dl);   </inputbuf>
+    </process>
+  </process-list>
+  <resource-list>
+    <keylock hobtid="72057594045792256" dbid="5" objectname="Sales.dbo.Orders" indexname="PK_Orders" id="lock10169b5200" mode="X" associatedObjectId="72057594045792256">
+      <owner-list>
+        <owner id="process1015c9c8c8" mode="X"/>
+      </owner-list>
+      <waiter-list>
+        <waiter id="process100c3eb468" mode="S" requestType="wait"/>
+      </waiter-list>
+    </keylock>
+    <keylock hobtid="72057594045923328" dbid="5" objectname="Sales.dbo.Orders" indexname="IX_Orders_CustomerID" id="lock1000630b80" mode="S" associatedObjectId="72057594045923328">
+      <owner-list>
+        <owner id="process100c3eb468" mode="S"/>
+      </owner-list>
+      <waiter-list>
+        <waiter id="process1015c9c8c8" mode="X" requestType="wait"/>
+      </waiter-list>
+    </keylock>
+  </resource-list>
+</deadlock>
