@@ -1,0 +1,5 @@
+avg_cpu_ms|execs|query_text
+----------|-----|----------
+1096.53|1|SELECT TOP (10) c.RegionID, YEAR(o.OrderDate) AS y, COUNT_BIG(*) AS n, SUM(o.Amount) AS am
+29.22|1547|SELECT Status, OrderID FROM dbo.Shipments WHERE TrackingCode = @P1
+.04|47|SELECT Status, OrderID FROM dbo.Shipments WHERE TrackingCode = @P1

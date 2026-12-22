@@ -1,0 +1,27 @@
+objtype|usecounts|t|tail
+-------|---------|-|----
+Proc|2824|CREATE   PROCEDURE dbo.GetCustomerTotals @CustomerID int AS |CREATE   PROCEDURE dbo.GetCustomerTotals @CustomerID int
+AS
+SET NOCOUNT ON;
+SELECT COUNT(*) AS orders, SUM(Amount) AS amount, MAX(OrderDate) AS last_order
+FROM dbo.Orders
+WHERE CustomerID = @CustomerID;
+
+Prepared|1|(@CustomerID int)SELECT COUNT(*) AS orders, SUM(Amount) AS a|erDate) AS last_order
+FROM dbo.Orders
+WHERE CustomerID = @CustomerID option (PLAN PER VALUE(ObjectID = 1093578934, QueryVariantID = 3, predicate_range([Sales].[dbo].[Orders].[CustomerID] = @CustomerID, 100.0, 100000.0)))
+Prepared|2|(@CustomerID int)SELECT COUNT(*) AS orders, SUM(Amount) AS a|erDate) AS last_order
+FROM dbo.Orders
+WHERE CustomerID = @CustomerID option (PLAN PER VALUE(ObjectID = 1093578934, QueryVariantID = 1, predicate_range([Sales].[dbo].[Orders].[CustomerID] = @CustomerID, 100.0, 100000.0)))
+Prepared|1|(@CustomerID int)SELECT COUNT(*) AS orders, SUM(Amount) AS a|erDate) AS last_order
+FROM dbo.Orders
+WHERE CustomerID = @CustomerID option (PLAN PER VALUE(ObjectID = 1093578934, QueryVariantID = 1, predicate_range([Sales].[dbo].[Orders].[CustomerID] = @CustomerID, 100.0, 100000.0)))
+Prepared|4801|(@CustomerID int)SELECT COUNT(*) AS orders, SUM(Amount) AS a|erDate) AS last_order
+FROM dbo.Orders
+WHERE CustomerID = @CustomerID option (PLAN PER VALUE(ObjectID = 1093578934, QueryVariantID = 1, predicate_range([Sales].[dbo].[Orders].[CustomerID] = @CustomerID, 100.0, 100000.0)))
+Prepared|1|(@CustomerID int)SELECT COUNT(*) AS orders, SUM(Amount) AS a|erDate) AS last_order
+FROM dbo.Orders
+WHERE CustomerID = @CustomerID option (PLAN PER VALUE(ObjectID = 1093578934, QueryVariantID = 1, predicate_range([Sales].[dbo].[Orders].[CustomerID] = @CustomerID, 100.0, 100000.0)))
+Prepared|1|(@CustomerID int)SELECT COUNT(*) AS orders, SUM(Amount) AS a|erDate) AS last_order
+FROM dbo.Orders
+WHERE CustomerID = @CustomerID option (PLAN PER VALUE(ObjectID = 1093578934, QueryVariantID = 1, predicate_range([Sales].[dbo].[Orders].[CustomerID] = @CustomerID, 100.0, 100000.0)))

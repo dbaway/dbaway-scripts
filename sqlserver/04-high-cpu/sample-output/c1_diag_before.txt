@@ -1,0 +1,12 @@
+sql_cpu_pct_of_server|explained_by_queries_pct|batches_per_sec|compiles_per_sec
+---------------------|------------------------|---------------|----------------
+99.3|100.4|65|1
+pct_of_sql_cpu|execs|avg_cpu_ms|plans|a_plan_handle|query_text
+--------------|-----|----------|-----|-------------|----------
+95.0|688|28.51|2|0x060005004AB5610DE0024C830D00000001000000000000000000000000000000000000000000000000000000|SELECT Status, OrderID FROM dbo.Shipments WHERE TrackingCode = @P1
+5.3|1|1096.53|1|0x06000500C74DEA17A0224C830D00000001000000000000000000000000000000000000000000000000000000|SELECT TOP (10) c.RegionID, YEAR(o.OrderDate) AS y, COUNT_BIG(*) AS n, SUM(o.Amount) AS am
+.0|1|5.93|1|0x060001004FDC661E20124C830D00000001000000000000000000000000000000000000000000000000000000|SELECT sql_handle, plan_handle, statement_start_offset, statement_end_offset, creation_tim
+.0|1|.13|1|0x060001004FDC661E20124C830D00000001000000000000000000000000000000000000000000000000000000|SELECT @cpu_ms = process_kernel_time_ms + process_user_time_ms - @cpu0 FROM sys.dm_os_sys_
+.0|1|.05|1|0x06000500B798902D402A4C830D00000001000000000000000000000000000000000000000000000000000000|select table_id, item_guid, oplsn_fseqno, oplsn_bOffset, oplsn_slotid  from [Sales].[sys].
+session_id|status|cpu_ms|elapsed_ms|query_text
+----------|------|------|----------|----------
