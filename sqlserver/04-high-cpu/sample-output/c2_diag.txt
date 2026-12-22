@@ -1,0 +1,10 @@
+sql_cpu_pct_of_server|explained_by_queries_pct|batches_per_sec|compiles_per_sec
+---------------------|------------------------|---------------|----------------
+94.9|99.3|23|1
+pct_of_sql_cpu|execs|avg_cpu_ms|plans|a_plan_handle|query_text
+--------------|-----|----------|-----|-------------|----------
+99.2|225|88.31|1|0x05000500B6B02E4160D94B830D00000001000000000000000000000000000000000000000000000000000000|SELECT COUNT(*) AS orders, SUM(Amount) AS amount, MAX(OrderDate) AS last_order FROM dbo.Or
+.0|1|3.46|1|0x060001004FDC661E20124C830D00000001000000000000000000000000000000000000000000000000000000|SELECT sql_handle, plan_handle, statement_start_offset, statement_end_offset, creation_tim
+.0|1|.11|1|0x060001004FDC661E20124C830D00000001000000000000000000000000000000000000000000000000000000|SELECT @cpu_ms = process_kernel_time_ms + process_user_time_ms - @cpu0 FROM sys.dm_os_sys_
+session_id|status|cpu_ms|elapsed_ms|query_text
+----------|------|------|----------|----------

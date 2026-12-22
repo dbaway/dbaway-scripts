@@ -1,0 +1,4 @@
+Changed database context to 'Sales'.
+query_id|plans|before_ms|recent_ms|recent_total_ms|query_text
+--------|-----|---------|---------|---------------|----------
+1|2|.09|54.56|117092|(@CustomerID int)SELECT COUNT(*) AS orders, SUM(Amount) AS amount, MAX(OrderDate) AS last_

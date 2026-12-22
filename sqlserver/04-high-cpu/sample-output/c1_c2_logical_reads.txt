@@ -1,0 +1,21 @@
+Changed database context to 'Sales'.
+Status|OrderID
+------|-------
+IN TRANSIT|617280
+Table 'Shipments'. Scan count 1, logical reads 1071, 
+Status|OrderID
+------|-------
+IN TRANSIT|617280
+Table 'Shipments'. Scan count 0, logical reads 3, 
+n|a|d
+-|-|-
+7|2093.00|2026-11-21 02:14:00
+Table 'Orders'. Scan count 3, logical reads 11459, 
+n|a|d
+-|-|-
+7|2093.00|2026-11-21 02:14:00
+Table 'Orders'. Scan count 1, logical reads 24, 
+n|a|d
+-|-|-
+400000|182584100.00|2026-12-01 00:00:00
+Table 'Orders'. Scan count 1, logical reads 1225706, 

@@ -1,0 +1,7 @@
+objtype|plans|used_once|mb
+-------|-----|---------|--
+Adhoc|1820|1805|245
+View|8|0|1
+query_hash|cached_copies|sample_text
+----------|-------------|-----------
+0xB5A671B0D8791F70|1716|SELECT o.OrderID, o.Amount, c.Name, r.Name, s.TrackingCode, 

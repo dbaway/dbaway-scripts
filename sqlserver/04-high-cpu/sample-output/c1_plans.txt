@@ -1,0 +1,28 @@
+Changed database context to 'Sales'.
+StmtText
+--------
+DECLARE @p nvarchar(20) = N'TRK0000123456';
+SELECT Status, OrderID FROM dbo.Shipments WHERE TrackingCode = @p;
+
+(2 rows affected)
+StmtText
+--------
+  |--Index Scan(OBJECT:([Sales].[dbo].[Shipments].[UX_Shipments_TrackingCode]),  WHERE:(CONVERT_IMPLICIT(nvarchar(20),[Sales].[dbo].[Shipments].[TrackingCode],0)=[@p]))
+
+(1 rows affected)
+StmtText
+--------
+DECLARE @p varchar(20) = 'TRK0000123456';
+SELECT Status, OrderID FROM dbo.Shipments WHERE TrackingCode = @p;
+
+(2 rows affected)
+StmtText
+--------
+  |--Index Seek(OBJECT:([Sales].[dbo].[Shipments].[UX_Shipments_TrackingCode]), SEEK:([Sales].[dbo].[Shipments].[TrackingCode]=[@p]) ORDERED FORWARD)
+
+(1 rows affected)
+usecounts|conversion|query_text
+---------|----------|----------
+1547|CONVERT_IMPLICIT(nvarchar(20),[Sales].[dbo].[Shipments].[TrackingCode],0)=[@P1]|(@P1 nvarchar(26))SELECT Status, OrderID FROM dbo.Shipments WHERE TrackingCode = @P1
+
+(1 rows affected)

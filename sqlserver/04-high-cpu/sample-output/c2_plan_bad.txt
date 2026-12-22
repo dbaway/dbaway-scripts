@@ -1,0 +1,4 @@
+Changed database context to 'Sales'.
+plan_handle|cached_time|execs|avg_cpu_ms|min_cpu_ms|compiled_for|access_method
+-----------|-----------|-----|----------|----------|------------|-------------
+0x05000500B6B02E4160D94B830D00000001000000000000000000000000000000000000000000000000000000|2026-12-22 20:38:10.140|351|91.00|79.22|(1)|Clustered Index Scan

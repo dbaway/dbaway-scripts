@@ -1,0 +1,10 @@
+sql_cpu_pct_of_server|explained_by_queries_pct|batches_per_sec|compiles_per_sec
+---------------------|------------------------|---------------|----------------
+98.6|4.3|330|328
+pct_of_sql_cpu|execs|avg_cpu_ms|plans|a_plan_handle|query_text
+--------------|-----|----------|-----|-------------|----------
+3.4|2657|.27|2650|0x06000500FFFAAC2580DE18D00D00000001000000000000000000000000000000000000000000000000000000|SELECT o.OrderID, o.Amount, c.Name, r.Name, s.TrackingCode, s.Status, ca.Name FROM dbo.Ord
+.2|1|35.28|1|0x060001004FDC661E80FDC7BC0D00000001000000000000000000000000000000000000000000000000000000|SELECT sql_handle, plan_handle, statement_start_offset, statement_end_offset, creation_tim
+.0|1|.44|1|0x060001004FDC661E80FDC7BC0D00000001000000000000000000000000000000000000000000000000000000|SELECT @cpu_ms = process_kernel_time_ms + process_user_time_ms - @cpu0 FROM sys.dm_os_sys_
+session_id|status|cpu_ms|elapsed_ms|query_text
+----------|------|------|----------|----------
