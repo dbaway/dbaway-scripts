@@ -1,0 +1,5 @@
+redo_session|command|wait_type|wait_s|blocker|login_name|program_name|blocker_query
+------------|-------|---------|------|-------|----------|------------|-------------
+95|DB STARTUP|LCK_M_SCH_M|26|53|sa|SQLCMD|SELECT COUNT_BIG(*) FROM dbo.Orders AS a JOIN dbo.Orders AS 
+
+(1 rows affected)
