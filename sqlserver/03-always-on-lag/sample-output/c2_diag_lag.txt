@@ -1,0 +1,5 @@
+replica|db|sync_state|suspended|send_queue_mb|redo_queue_mb|redo_mb_s|lag_s|commit_gap_s
+-------|--|----------|---------|-------------|-------------|---------|-----|------------
+sql2|Sales|SYNCHRONIZING|NULL|0|58|22|0|21
+
+(1 rows affected)

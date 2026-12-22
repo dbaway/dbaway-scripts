@@ -1,0 +1,11 @@
+replica|is_primary|sync_state|suspended|reason
+-------|----------|----------|---------|------
+sql2|0|NOT SYNCHRONIZING|0|NULL
+sql1|1|NOT SYNCHRONIZING|1|SUSPEND_FROM_USER
+
+(2 rows affected)
+name|log_reuse_wait_desc
+----|-------------------
+Sales|AVAILABILITY_REPLICA
+
+(1 rows affected)

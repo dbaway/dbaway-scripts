@@ -1,0 +1,5 @@
+utc_time|object_name
+--------|-----------
+2026-12-22 10:58:45|lock_redo_blocked
+
+(1 rows affected)
