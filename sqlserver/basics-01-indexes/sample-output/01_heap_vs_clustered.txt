@@ -1,0 +1,17 @@
+Changed database context to 'Sales'.
+== Heap: table scan
+OrderID|OrderDate|Total
+-------|---------|-----
+734512|2025-06-19 13:57:36|874.44
+Table 'Orders'. Scan count 1, logical reads 19233, physical reads 0
+== Clustered index: root, intermediate page, leaf
+OrderID|OrderDate|Total
+-------|---------|-----
+734512|2025-06-19 13:57:36|874.44
+Table 'Orders'. Scan count 0, logical reads 3, physical reads 0
+== Levels of the tree (index_level 0 = leaf = the table itself)
+index_level|page_count|record_count
+-----------|----------|------------
+2|1|32
+1|32|19233
+0|19233|1000000

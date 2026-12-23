@@ -1,0 +1,22 @@
+Processed 34272 pages for database 'Sales', file 'Sales' on file 1.
+Processed 2 pages for database 'Sales', file 'Sales_log' on file 1.
+BACKUP DATABASE successfully processed 34274 pages in 0.125 seconds (2142.093 MB/sec).
+Changed database context to 'Sales'.
+nonclustered indexes=0 run=1 log_KB=2602
+nonclustered indexes=0 run=2 log_KB=2596
+nonclustered indexes=0 run=3 log_KB=2603
+nonclustered indexes=1 run=1 log_KB=8491
+nonclustered indexes=1 run=2 log_KB=3585
+nonclustered indexes=1 run=3 log_KB=3579
+nonclustered indexes=2 run=1 log_KB=12534
+nonclustered indexes=2 run=2 log_KB=4635
+nonclustered indexes=2 run=3 log_KB=4629
+nonclustered indexes=3 run=1 log_KB=15989
+nonclustered indexes=3 run=2 log_KB=5751
+nonclustered indexes=3 run=3 log_KB=5690
+nonclustered indexes=4 run=1 log_KB=17533
+nonclustered indexes=4 run=2 log_KB=6744
+nonclustered indexes=4 run=3 log_KB=6745
+nonclustered indexes=5 run=1 log_KB=17112
+nonclustered indexes=5 run=2 log_KB=7822
+nonclustered indexes=5 run=3 log_KB=7760
