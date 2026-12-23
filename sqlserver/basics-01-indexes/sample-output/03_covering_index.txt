@@ -31,3 +31,8 @@ OrderID|OrderDate|Total
 934664|2025-11-12 12:37:12|230.68
 984664|2025-12-18 23:37:12|730.68
 Table 'Orders'. Scan count 1, logical reads 3, physical reads 0
+== 1,000 customers, covering index: seek + range scan, no lookups (compare with 02_key_lookup.sql)
+ 
+-
+9096700.00
+Table 'Orders'. Scan count 1, logical reads 75, physical reads 0
