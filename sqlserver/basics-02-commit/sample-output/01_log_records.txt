@@ -1,0 +1,6 @@
+Changed database context to 'Sales'.
+Current LSN|Operation|Context|Log Record Length|Transaction ID
+-----------|---------|-------|-----------------|--------------
+0000002A:00001910:0001|LOP_BEGIN_XACT|LCX_NULL|100|0000:00000428
+0000002A:00001910:0002|LOP_MODIFY_ROW|LCX_CLUSTERED|120|0000:00000428
+0000002A:00001910:0003|LOP_COMMIT_XACT|LCX_NULL|84|0000:00000428

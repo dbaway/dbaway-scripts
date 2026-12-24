@@ -1,0 +1,10 @@
+Changed database context to 'Sales'.
+what|database_transaction_log_bytes_used|database_transaction_log_record_count
+----|-----------------------------------|-------------------------------------
+log used by the transaction (bytes)|120120|1001
+what|bytes_written|writes
+----|-------------|------
+log file|126976|3
+what|pages|KB
+----|-----|--
+dirty Orders data pages|1000|8000
