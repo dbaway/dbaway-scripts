@@ -1,0 +1,28 @@
+Changed database context to 'Sales'.
+run|mode|ms|log_writes|log_KB|writelog_ms
+---|----|--|----------|------|-----------
+1|commit per row|4937|10002|40528|3152
+run|mode|ms|log_writes|log_KB|writelog_ms
+---|----|--|----------|------|-----------
+1|one commit|113|39|2292|0
+run|mode|ms|log_writes|log_KB|writelog_ms
+---|----|--|----------|------|-----------
+1|per row, delayed durability|153|198|4660|0
+run|mode|ms|log_writes|log_KB|writelog_ms
+---|----|--|----------|------|-----------
+2|commit per row|5550|10001|40008|3565
+run|mode|ms|log_writes|log_KB|writelog_ms
+---|----|--|----------|------|-----------
+2|one commit|92|39|2292|0
+run|mode|ms|log_writes|log_KB|writelog_ms
+---|----|--|----------|------|-----------
+2|per row, delayed durability|149|386|5000|0
+run|mode|ms|log_writes|log_KB|writelog_ms
+---|----|--|----------|------|-----------
+3|commit per row|4864|10001|40004|3040
+run|mode|ms|log_writes|log_KB|writelog_ms
+---|----|--|----------|------|-----------
+3|one commit|95|39|2292|1
+run|mode|ms|log_writes|log_KB|writelog_ms
+---|----|--|----------|------|-----------
+3|per row, delayed durability|162|219|4668|0

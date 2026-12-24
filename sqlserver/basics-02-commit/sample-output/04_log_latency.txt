@@ -1,0 +1,14 @@
+database_name|num_of_writes|avg_write_ms|avg_bytes_per_write
+-------------|-------------|------------|-------------------
+Sales|31084|.24|4797
+master|167|.30|9884
+model|111|.32|8671
+msdb|122|.25|8628
+tempdb|8|.13|10752
+
+(5 rows affected)
+wait_type|waiting_tasks_count|wait_time_ms|avg_ms
+---------|-------------------|------------|------
+WRITELOG|30522|9999|.33
+
+(1 rows affected)

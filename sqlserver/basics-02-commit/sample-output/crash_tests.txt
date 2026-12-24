@@ -1,0 +1,36 @@
+== 1. Changed in memory, not committed
+   data file on disk: STOCK-10 x1, STOCK-09 x0
+   SELECT after restart: STOCK-10
+== 2. Not committed, but a checkpoint wrote the page
+   data file on disk: STOCK-10 x0, STOCK-09 x1
+   log: 1 transactions rolled back in database 'Sales' (5:0). This is an informational mes
+   SELECT after restart: STOCK-10
+== 3. Committed, server killed before the client gets the answer
+   client got an error: OperationalError (20017, b'DB-Lib error message 20017, severity 9:\nUnexpected EOF from the server\nDB-Lib error message 20047, severity 9:\nDBPROCESS is dead or not e
+   SELECT after restart: STOCK-09
+== 4. Normal COMMIT: killed right after the client is told it is done (5 runs)
+   client: done | after restart: STOCK-09
+   client: done | after restart: STOCK-09
+   client: done | after restart: STOCK-09
+   client: done | after restart: STOCK-09
+   client: done | after restart: STOCK-09
+== 5. Delayed durability: killed right after the client is told it is done (5 runs)
+   client: done | after restart: STOCK-10
+   client: done | after restart: STOCK-10
+   client: done | after restart: STOCK-10
+   client: done | after restart: STOCK-10
+   client: done | after restart: STOCK-10
+== 5b. Insert loop, one commit per row: last id confirmed to the client vs last id after restart (3 runs each)
+   DELAYED_DURABILITY=OFF: confirmed 1202, found 1202, confirmed but lost 0
+   DELAYED_DURABILITY=OFF: confirmed 1036, found 1037, confirmed but lost 0
+   DELAYED_DURABILITY=OFF: confirmed 986, found 986, confirmed but lost 0
+   DELAYED_DURABILITY=ON: confirmed 1812, found 1810, confirmed but lost 2
+   DELAYED_DURABILITY=ON: confirmed 1707, found 1701, confirmed but lost 6
+   DELAYED_DURABILITY=ON: confirmed 1689, found 1684, confirmed but lost 5
+== 6. Committed, then the log file is lost (needs /var/opt/mssql on the volume c2data)
+   data file on disk: STOCK-10 x1, STOCK-09 x0
+   state: RECOVERY_PENDING
+   Msg 945, Level 14, State 2, Server 4686d4b2b603, Line 1
+   Database 'Sales' cannot be opened due to inaccessible files or insufficient memory or disk space.  See the SQL Server errorlog for details.
+   log file back:
+   SELECT after restart: STOCK-09

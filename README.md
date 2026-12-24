@@ -16,6 +16,7 @@ How the engine works, one piece at a time.
 | Episode | Folder |
 |---------|--------|
 | 1. Indexes | [sqlserver/basics-01-indexes](sqlserver/basics-01-indexes) |
+| 2. COMMIT | [sqlserver/basics-02-commit](sqlserver/basics-02-commit) |
 
 Lab scripts create load and break things on purpose. Read each script header before running it, and never run lab scripts in production.
 
