@@ -1,0 +1,73 @@
+== 8 GB, after reading the whole table
+report ms|7531
+database_name|memory_MB|dirty_MB
+-------------|---------|--------
+Sales|2989|0
+model_msdb|4|0
+ResourceDb|3|0
+msdb|3|0
+master|2|0
+model_replicatedmaster|2|0
+tempdb|1|0
+model|0|0
+
+(8 rows affected)
+table_name|index_name|memory_MB
+----------|----------|---------
+Orders|PK_Orders|2987
+sysobjvalues|clst|0
+syscolpars|clst|0
+sysschobjs|nc2|0
+sysrscols|clst|0
+sysschobjs|clst|0
+syscolpars|nc|0
+sysschobjs|nc1|0
+plan_persist_plan|plan_persist_plan_cidx|0
+sysidxstats|clst|0
+
+(10 rows affected)
+all in memory|8192|1833|369820|0|0|NULL|2990|30
+== 1.5 GB: only just fits. A report runs next to it
+settle|1536|2457|369795|0|0|NULL|1139|31
+before|1536|1870|369870|0|0|NULL|1139|31
+report ms|2778
+after report|1536|1703|369908|0|0|NULL|1152|2
+again|1536|2299|369607|0|0|NULL|1152|5
+settle|1536|1745|370011|0|0|NULL|1152|7
+before|1536|1681|369982|0|0|NULL|1152|9
+report ms|2910
+after report|1536|3436|369891|3182|36|.32|1156|3
+again|1536|3154|369746|2746|28|.31|1158|7
+settle|1536|2646|369788|1687|16|.28|1141|10
+before|1536|2290|369908|309|2|.43|1144|13
+report ms|3438
+after report|1536|2400|369871|0|0|NULL|1137|3
+again|1536|2187|370072|0|0|NULL|1137|5
+== 2 GB: quiet for 5 minutes, then the report
+settle|2048|2423|369788|0|0|NULL|1137|11
+settle|2048|1965|369788|0|0|NULL|1137|14
+before|2048|1804|369833|0|0|NULL|1137|336
+report ms|3478
+after report|2048|2039|369699|678|7|.32|1667|1
+again|2048|2388|369960|743|7|.38|1664|5
+== narrow index at 8 GB, for reference
+IX_Orders_Total|18818|147
+PK_Orders|382374|2987
+settle|8192|1734|156085|434|3|.23|715|2
+run|8192|1406|155967|0|0|NULL|715|3
+run|8192|1588|156002|0|0|NULL|715|5
+table_name|index_name|memory_MB
+----------|----------|---------
+Orders|PK_Orders|579
+Orders|IX_Orders_Total|134
+sysobjvalues|clst|0
+syscolpars|clst|0
+sysidxstats|clst|0
+sysrscols|clst|0
+plan_persist_plan|plan_persist_plan_cidx|0
+sysschobjs|clst|0
+sysrowsets|clust|0
+sysallocunits|clust|0
+
+(10 rows affected)
+DONE
